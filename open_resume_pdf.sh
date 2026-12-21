@@ -2,7 +2,7 @@
 
 # Required parameters:
 # @raycast.schemaVersion 1
-# @raycast.title Resume pdf
+# @raycast.title resume pdf
 # @raycast.mode silent
 
 # Optional parameters:

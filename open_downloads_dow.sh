@@ -2,7 +2,7 @@
 
 # Required parameters:
 # @raycast.schemaVersion 1
-# @raycast.title Dow
+# @raycast.title dow
 # @raycast.mode silent
 
 # Optional parameters:
