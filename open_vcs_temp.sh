@@ -2,7 +2,7 @@
 
 # Required parameters:
 # @raycast.schemaVersion 1
-# @raycast.title temp
+# @raycast.title tmp
 # @raycast.mode silent
 
 # Optional parameters:
