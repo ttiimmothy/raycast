@@ -2,7 +2,7 @@
 
 # Required parameters:
 # @raycast.schemaVersion 1
-# @raycast.title u pdf
+# @raycast.title updf
 # @raycast.mode silent
 
 # Optional parameters:
