@@ -2,7 +2,7 @@
 
 # Required parameters:
 # @raycast.schemaVersion 1
-# @raycast.title developer
+# @raycast.title deve
 # @raycast.mode silent
 
 # Optional parameters:
