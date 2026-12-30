@@ -6,7 +6,7 @@
 # @raycast.mode silent
 
 # Optional parameters:
-# @raycast.packageName Finder
+# @raycast.packageName Developer
 # @raycast.icon icons/finder_icon.png
 
 # Documentation:
