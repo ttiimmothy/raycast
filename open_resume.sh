@@ -14,4 +14,4 @@
 # @raycast.author timoptimothy
 # @raycast.authorURL https://raycast.com/timoptimothy
 
-open ~/Living/Formatted\ resume
+open ~/Living/Relevant/formatted\ resume
