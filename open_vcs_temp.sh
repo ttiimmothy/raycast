@@ -14,4 +14,4 @@
 # @raycast.author timoptimothy
 # @raycast.authorURL https://raycast.com/timoptimothy
 
-open ~/Developer/computer/vcs/temp
+open ~/Developer/computer/vcs/tmp
